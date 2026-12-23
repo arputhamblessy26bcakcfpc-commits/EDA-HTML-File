@@ -1,4 +1,4 @@
 # EDA-HTML-File
 
-## Create a static Page
+## 1. Create a static Page
 
